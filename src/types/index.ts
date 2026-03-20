@@ -44,5 +44,5 @@ export interface TransactionFilters {
 export interface DashboardSummary {
   storage: Storage;
   latest_balance: number;
-  transaction_count: number;
+  transaction_count?: number;
 }
